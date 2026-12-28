@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NightlyClient • Minecraft 26.3</title>
@@ -8,19 +8,19 @@
 canvas,body:before{position:absolute;inset:0;width:100%;height:100%;z-index:-2;image-rendering:pixelated}body:before{content:"";z-index:-1;background:linear-gradient(90deg,#08081deb,transparent 77%),linear-gradient(transparent 78%,#070718)}
 header,footer,.brand,a,button,.tag{display:flex;align-items:center}header,footer{justify-content:space-between;padding:28px 0}header{border-bottom:1px solid #ffffff24}.brand{gap:12px;font-size:21px;font-weight:700;letter-spacing:-.7px}button,a{cursor:pointer;gap:10px;font:inherit;font-weight:600;border-radius:12px;border:1px solid #ffffff38;padding:11px 17px;color:inherit;background:#17152d9c}button:hover{background:#39335d}main{margin:auto 0;padding:64px 0 90px}.tag{gap:10px;color:#dfd7ff;font-weight:600;font-size:15px}.tag b{color:#c3afff;border:1px solid #ae8fff55;background:#9772ff20;padding:4px 11px;border-radius:7px}
 h1{font-size:clamp(54px,7.65vw,150px);letter-spacing:-.074em;line-height:1.04;margin:22px 0 16px;font-weight:800}span{color:#b69aff}p{color:#dad7ef;font-size:clamp(18px,1.55vw,26px);margin:0 0 36px}a{width:fit-content;padding:17px 30px;background:#b9a2ff;color:#160f31;text-decoration:none;font-size:18px;font-weight:700;box-shadow:0 6px 36px #9662ff33}a:hover{background:#d1c0ff}small{display:block;color:#c2bfd8;font-size:14px;margin-top:15px}footer{font-size:14px;color:#c2bfd8;border-top:1px solid #ffffff24}footer button{padding:0;background:none;border:none;font-weight:400}footer button:hover{background:none;color:white;text-decoration:underline}
-dialog{background:#14132c;color:white;border:1px solid #544970;border-radius:20px;padding:30px;width:min(92%,500px)}dialog::backdrop{background:#030317bc;backdrop-filter:blur(6px)}h2{margin:0 0 16px}ol{padding-left:22px}li{margin:12px 0;color:#e3defb}code{overflow-wrap:anywhere;color:#c5afff}form{margin-top:24px}form button{margin-left:auto}
+dialog{max-height:90svh;overflow:auto;background:#14132c;color:white;border:1px solid #544970;border-radius:20px;padding:30px;width:min(92%,500px)}dialog::backdrop{background:#030317bc;backdrop-filter:blur(6px)}h2{margin:0 0 16px}ol{padding-left:22px}li{margin:12px 0;color:#e3defb}code{overflow-wrap:anywhere;color:#c5afff}form{margin-top:24px}form button{margin-left:auto}
 @media(max-width:720px){body{padding:0 5vw}header,footer{padding:20px 0}header button{font-size:14px;padding:9px 12px}.brand{font-size:17px;gap:6px}.brand svg{width:26px}header button svg{display:none}main{margin:auto 0 0;padding:180px 0 48px}h1{font-size:13.6vw}body:before{background:linear-gradient(transparent 22%,#08081dbb 48%,#08081d 99%)}p{margin-bottom:26px}a{justify-content:center;width:100%}small{text-align:center}}
 </style>
 <canvas aria-hidden="true"></canvas>
 <header><div class="brand"><svg width="36" height="36" viewBox="0 0 32 32" fill="#bda6ff"><path d="M12 2h5v3h-5v4H9v8h4v4h9v-3h5v-4h3v7h-3v5h-5v3H9v-3H5v-5H2V10h3V6h7zM23 1h2v4h4v2h-4v4h-2V7h-4V5h4z"/></svg>NightlyClient</div>
 <button onclick="document.getElementById('guide').showModal()"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg>Installation</button></header>
-<main><div class="tag"><b>v1.6.9</b> Minecraft 26.3</div>
+<main><div class="tag"><b>v1.6.16</b> Minecraft 26.3</div>
 <h1>Nightly<span>Client</span></h1>
-<p>Client Fabric pour Minecraft Java Edition</p>
-<a href="NightlyClient-26.3.jar?v=1.6.9" download="NightlyClient-26.3.jar"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></svg>Télécharger NightlyClient</a>
-<small>NightlyClient-26.3.jar &nbsp;·&nbsp; 6,99 Mo</small></main>
-<footer>© NightCo<button onclick="document.getElementById('hash').showModal()">Empreinte SHA-256</button></footer>
-<dialog id="guide"><h2>Installer NightlyClient</h2><ol><li>Prépare un profil Minecraft 26.3 avec Java 25 ou plus récent et Fabric Loader 0.20.1 ou supérieur.</li><li>Ferme le jeu et ouvre le dossier <code>mods</code> de ce profil. Ajoute une version de Fabric API compatible avec Minecraft 26.3.</li><li>Place <code>NightlyClient-26.3.jar</code> dans le même dossier, sans le décompresser. Le fichier contient déjà Baritone API 1.20.0.</li><li>Lance le jeu avec le profil Fabric.</li></ol><form method="dialog"><button>Fermer</button></form></dialog>
-<dialog id="hash"><h2>Empreinte SHA-256</h2>NightlyClient-26.3.jar<br><br><code>0857AEAADE30995AF940CBC715ACFC8ACFDF8B5679424BF20571311C6434F4AE</code><form method="dialog"><button>Fermer</button></form></dialog>
+<p>A Fabric mod for Minecraft Java Edition</p>
+<a href="NightlyClient-26.3.jar?v=1.6.16" download="NightlyClient-26.3.jar"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></svg>Download NightlyClient</a>
+<small>NightlyClient-26.3.jar &nbsp;·&nbsp; 7.03 MB</small></main>
+<footer>© NightCo<button onclick="document.getElementById('hash').showModal()">SHA-256 checksum</button></footer>
+<dialog id="guide"><h2>Install NightlyClient</h2><ol><li>Use Minecraft 26.3 with Java 25 or later and Fabric Loader 0.20.1 or later.</li><li>Close Minecraft. Open the <code>mods</code> folder for your profile and add Fabric API for Minecraft 26.3.</li><li>Replace your previous NightlyClient JAR with <code>NightlyClient-26.3.jar</code>. Keep the JAR intact. Baritone API 1.20.0 is included.</li><li>Launch your Fabric profile and press <strong>Right Shift</strong> in a world to open the menu.</li></ol><h3>New in 1.6.16</h3><p style="font-size:16px;margin:0">Find Auto Reconnect under Player and Cover Screen under HUD. Press Right Shift to access the menu while covered, or Esc on the black screen to return to the game.</p><form method="dialog"><button>Close</button></form></dialog>
+<dialog id="hash"><h2>SHA-256 checksum</h2>NightlyClient-26.3.jar<br><br><code>61FE7D43112B83D341EFDFDC4EDCD7B30C32792B5DAE1F8ECA7C645315E8640C</code><form method="dialog"><button>Close</button></form></dialog>
 <script src="night.js"></script>
 </html>
